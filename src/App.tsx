@@ -4,7 +4,7 @@ import { ArrowDown, ArrowRight, ArrowUpRight, Camera, Clapperboard, Menu, X, Ins
 const work = [
   { title: 'The Wedding Edit', type: 'WEDDING FILM', year: '2026', image: 'https://images.unsplash.com/photo-1537633552985-df8429e8048b?auto=format&fit=crop&w=1200&q=85', size: 'wide' },
   { title: 'Golden Hour Stories', type: 'CINEMATIC', year: '2026', image: 'https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=1000&q=85', size: 'tall' },
-  { title: 'A Day in Frames', type: 'EVENT PHOTOGRAPHY', year: '2025', image: 'https://images.unsplash.com/photo-1507504031003-b417219a0guard?auto=format&fit=crop&w=1000&q=85', size: 'tall' },
+  { title: 'A Day in Frames', type: 'EVENT PHOTOGRAPHY', year: '2025', image: 'https://images.unsplash.com/photo-1511795409834-ef04bbd61622?auto=format&fit=crop&w=1000&q=85', size: 'tall' },
   { title: 'Quiet Moments', type: 'PORTRAITS', year: '2025', image: 'https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=1200&q=85', size: 'wide' },
   { title: 'The Celebration', type: 'EVENT FILM', year: '2025', image: 'https://images.unsplash.com/photo-1464366400600-7168b8af9bc3?auto=format&fit=crop&w=1000&q=85', size: 'wide' },
   { title: 'Frames of Love', type: 'WEDDING PHOTOGRAPHY', year: '2024', image: 'https://images.unsplash.com/photo-1511285560929-80b456fea0bc?auto=format&fit=crop&w=1000&q=85', size: 'tall' },
